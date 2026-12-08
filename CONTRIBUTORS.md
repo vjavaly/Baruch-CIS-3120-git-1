@@ -70,3 +70,4 @@ Meriam Hani (GitHub: meriamhani | The Maze Runner
 - **Taecvin Ni** (GitHub: 8oop) | Dune Part 2
 - **ISHWOR SHRESTHA** (GitHub: ishworshrestha703-code) | The Last Airbender
 **Tyler Petty** (GitHub: TPetty68) | Shutter Island
+- **Nosaifa Lima** (GitHub: Nosaifa505) | Coraline
